@@ -1,0 +1,16 @@
+# Wi-Fi password
+settings.toml
+
+# Files of the CIRCUITPY drive
+boot_out.txt
+lib/
+sd/
+.fseventsd/
+.metadata_never_index
+.Trashes
+.Trash-*
+
+# Local tools and macOS
+.remember/
+.DS_Store
+._*
